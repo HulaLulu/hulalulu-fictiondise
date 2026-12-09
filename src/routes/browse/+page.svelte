@@ -1,3 +1,1 @@
-<h1 class = "text-3xl"> Browse Products</h1>
-
-<h1> Products coming soon</h1>
+<h1 class = "text-3xl"> Products coming soon</h1>
