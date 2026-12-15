@@ -4,8 +4,8 @@
 
 <h1 class="text-3xl">Browse</h1>
 <p>We have {data.products.length} products.</p>
-<br>
 <hr>
+<br>
 
 <ul>
     {#each data.products as product}
