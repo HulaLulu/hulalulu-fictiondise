@@ -2,22 +2,13 @@
   let { data } = $props();
 </script>
 
-<h1>Browse</h1>
+<h1 class="text-3xl">Browse</h1>
 <p>We have {data.products.length} products.</p>
+<br>
+<hr>
 
-<p>
-  {data.products[0].name}:
-  ${data.products[0].price}
-</p>
-
-<p>
-  {data.products[1].name}:
-  ${data.products[1].price}
-</p>
-
-<p>
-  {data.products[2].name}:
-  ${data.products[2].price}
-</p>
-
-<pre>{JSON.stringify(data.products, null, 2)}</pre>
+<ul>
+    {#each data.products as product}
+        <li>{product.name}: ${product.price}</li>
+    {/each}
+</ul>
