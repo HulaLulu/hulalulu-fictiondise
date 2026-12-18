@@ -1,3 +1,5 @@
+@import '@fontsource/pacifico';
+@import '@fontsource/opendyslexic';
 @import 'tailwindcss';
 @plugin "daisyui" {
   themes: light --default;
@@ -34,5 +36,11 @@
   --border: 0.5px;
   --depth: 1;
   --noise: 0;
-
 }
+
+
+@theme {
+--font-sans: "pacifico", cursive;
+--font-heading: "opendyslexic", sans-serif;
+}
+h1,h2,h3, .font-pixel{ font-family: var(--font-heading); letter-spacing: 0.02em;}
