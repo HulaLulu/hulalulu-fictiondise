@@ -8,6 +8,18 @@ import ProductCard from '#lib/ProductCard.svelte'
 <hr>
 <br>
 
+
+<form method="GET" class="flex flex-wrap gap-2 items-end">
+    <label>
+        Search
+        <input name= "q" value={data.q} class="input" />
+    </label>
+    <button class= "btn btn-primary">Search</button>
+</form>
+
+<p> You searched for: {data.q}</p>
+
+
 {#if data.products.length === 0}
 <p>Sorry, No products at the moment!</p>
 {:else}

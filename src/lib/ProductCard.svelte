@@ -13,7 +13,8 @@
         {/if}
     </figure>
     <div class="card-body">
-            <h2 class="card-title">{product.name}</h2>
+            <h2 class="card-title"><a href="/product/{product.id}" class="link link-hover"> {product.name}</a>
+         </h2>
             <p class="text-lg font-bold">${product.price}</p>
             <button class="btn btn-lg bg-base-200">View Item</button>
             <button class="btn btn-lg bg-base-200">Add To Cart</button>
